@@ -3,7 +3,7 @@
 Bu proje, İstanbul toplu taşıma ekosistemindeki ödeme yöntemlerinin dijital dönüşümünü analiz etmektedir. **İBB Açık Veri Portalı**'ndan alınan resmi veri setlerini kullanarak, kredi kartı kullanım oranının 2030 yılına kadar olan eğilimini doğrusal olmayan bir regresyon modeli ile öngörmeyi amaçlamaktadır.
 
 ## Proje Özeti
-* **Veri Kaynağı:** İBB Toplu Ulaşım Geçiş Verileri (2023-2025).
+* **Veri Kaynağı:** İBB Toplu Ulaşım Geçiş Verileri (2023-2025)(https://data.ibb.gov.tr/dataset/toplu-ulasimda-istanbul-kart-harici-gecis-verisi).
 * **Hedef:** Toplu taşıma ekosisteminde kredi kartı kullanımının doygunluk noktasını (saturation point) belirlemek.
 * **Yöntem:** Doğrusal regresyon modelinin gerçekçi olmayan sonuçlar vermesi (%100 sınırını aşması) nedeniyle, pazar olgunluğunu hesaba katan **Lojistik Büyüme Modeli (S-Eğrisi)** uygulanmıştır.
 
