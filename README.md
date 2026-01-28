@@ -1,6 +1,6 @@
 # İstanbul Toplu Taşıma: Kredi Kartı Kullanım Analizi ve 2030 Projeksiyonu
 
-Bu proje, İstanbul toplu taşıma ekosistemindeki ödeme yöntemlerinin dijital dönüşümünü analiz etmektedir. **İBB Açık Veri Portalı**'ndan alınan resmi veri setlerini kullanarak, kredi ve banka kartı kullanım oranlarının 2030 yılına kadar olan eğilimini doğrusal olmayan bir regresyon modeli ile öngörmeyi amaçlamaktadır.
+Bu proje, İstanbul toplu taşıma ekosistemindeki ödeme yöntemlerinin dijital dönüşümünü analiz etmektedir. **İBB Açık Veri Portalı**'ndan alınan resmi veri setlerini kullanarak, kredi kartı kullanım oranının 2030 yılına kadar olan eğilimini doğrusal olmayan bir regresyon modeli ile öngörmeyi amaçlamaktadır.
 
 ## Proje Özeti
 * **Veri Kaynağı:** İBB Toplu Ulaşım Geçiş Verileri (2023-2025).
@@ -19,8 +19,8 @@ Bu proje, İstanbul toplu taşıma ekosistemindeki ödeme yöntemlerinin dijital
 4.  **2030 Projeksiyonu:** Model, 2030 yılı için yaklaşık **%60.66**'lık bir doygunluk noktası öngörmektedir. Bu sonuç, öğrenci veya indirimli kart kullanıcıları gibi kemik bir kitlenir geleneksel İstanbulkart tercihini koruyacağını kanıtlamaktadır.
 
 ## Dosya Yapısı
-* `data/`: İşlenmiş veri setlerini içerir.
-* `scripts/`: Veri temizleme ve modelleme için hazırlanan Python betikleri.
+* `data/`: İşlenmiş ve saf veri setlerini içerir.
+* `scripts/`: Veri temizleme ve modelleme için hazırlanan Python blokları.
 * `images/`: Trend analizleri ve tahmin grafiklerinin görselleştirmeleri.
 
 ---
